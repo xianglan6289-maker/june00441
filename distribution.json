@@ -4,7 +4,7 @@
     {
       "id": "primoria-1.21.1",
       "name": "PRIMORIA",
-      "description": "프리모리아 · Minecraft 1.21.1",
+      "description": "?꾨━紐⑤━??쨌 Minecraft 1.21.1",
       "version": "0.1.8-stage1",
       "address": "stallion-goldberg.tun.ply.gg:17947",
       "minecraftVersion": "1.21.1",
@@ -46,9 +46,9 @@
           "type": "File",
           "artifact": {
             "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1.jar",
-            "size": 2369873,
-            "MD5": "1ddab1a9316616a1481402fe0741b621",
-            "SHA256": "d6798cc04749395c56c3f07e8eb32fb4e69dc191d0862751bdd903fdc3d9a15d",
+            "size": 13224851,
+            "MD5": "20709279f836f3b5270974d2af0e514f",
+            "SHA256": "ed55bd7fd79d7b5024b85e00f2a613a23e9a324545ffd37f87dc9ad6bf36bede",
             "path": "mods/primoria.jar"
           }
         }

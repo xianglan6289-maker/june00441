@@ -1,16 +1,16 @@
 {
-  "status": "artifact-verified-launcher-integration-pending",
-  "minecraft": "1.21.1",
-  "neoforge": "21.1.267",
-  "java": 21,
-  "files": [
-    {
-      "path": "primoria-0.1.8-stage1.jar",
-      "size": 2369873,
-      "MD5": "1ddab1a9316616a1481402fe0741b621",
-      "SHA256": "d6798cc04749395c56c3f07e8eb32fb4e69dc191d0862751bdd903fdc3d9a15d",
-      "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1.jar",
-      "gitBlobSha": "3dab7961b3a5614d3c6a718694912760993c8ae5"
-    }
-  ]
+    "status":  "artifact-verified",
+    "minecraft":  "1.21.1",
+    "neoforge":  "21.1.267",
+    "java":  21,
+    "files":  [
+                  {
+                      "path":  "primoria-0.1.8-stage1.jar",
+                      "size":  13224851,
+                      "MD5":  "20709279f836f3b5270974d2af0e514f",
+                      "SHA256":  "ed55bd7fd79d7b5024b85e00f2a613a23e9a324545ffd37f87dc9ad6bf36bede",
+                      "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1.jar",
+                      "gitBlobSha":  "08013ca90258eb7ea89f8a3acc9dfef755322e1e"
+                  }
+              ]
 }
