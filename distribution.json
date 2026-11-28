@@ -9,7 +9,7 @@
       "address": "127.0.0.1:25580",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
-      "autoconnect": false,
+      "autoconnect": true,
       "javaOptions": {
         "supported": "21.x",
         "suggestedMajor": 21
