@@ -6,7 +6,7 @@
       "name": "PRIMORIA",
       "description": "프리모리아 · Minecraft 1.21.1",
       "version": "0.1.8-stage1",
-      "address": "127.0.0.1:25580",
+      "address": "stallion-goldberg.tun.ply.gg:17947",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
       "autoconnect": true,
