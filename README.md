@@ -16,3 +16,11 @@
 배포 주소 (최종 파일 게시 후 사용): `https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/distribution.json`
 
 인증 토큰, 클라이언트 시크릿, 서버 월드 및 개인 설정 파일은 이 공개 저장소에 업로드하지 않습니다.
+
+## 2026-11-29 1차 배포 후보
+
+- Minecraft 1.21.1 / NeoForge 21.1.267 / Java 21 / Primoria protocol 10.
+- Release artifact: `primoria-0.1.8-stage1-release1.jar`. Existing launcher downloads to `mods/primoria.jar`.
+- SHA-256: `2076553d0296ee02d0ff8b56a299093ab7abbe30c9d7ed1aff2239e584175538`.
+- 69 automated tests passed; creative tab, armor materials and chapter 1/2 HP verified in development runtime.
+- Earlier artifact retained for rollback. No world or account data included.
