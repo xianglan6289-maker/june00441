@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "servers": [
     {
       "id": "primoria-1.21.1",
@@ -42,13 +42,13 @@
         },
         {
           "id": "primoria:primoria:0.1.8-stage1",
-          "name": "PRIMORIA 0.1.8 Stage 1 Release 6",
+          "name": "PRIMORIA 0.1.8 Stage 1 Release 7",
           "type": "File",
           "artifact": {
-            "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release6.jar",
-            "size": 21763915,
-            "MD5": "826b513bc74f6f2aa5d3e916141d0a7c",
-            "SHA256": "a32c2ac813fde29268a610a9ce7c86c2bebb3e3e34e25010f8f27f9356b64e36",
+            "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release7.jar",
+            "size": 21805302,
+            "MD5": "e6d82b4b4fb705ec139dbc362f8493e9",
+            "SHA256": "41b2341341c173552ebb3214f683fbc4de776dd491aa9bcf95b16fea1fb9f3a5",
             "path": "mods/primoria.jar"
           }
         }
