@@ -1,32 +1,40 @@
 {
-  "status": "artifact-verified",
-  "minecraft": "1.21.1",
-  "neoforge": "21.1.267",
-  "java": 21,
-  "files": [
-    {
-      "path": "primoria-0.1.8-stage1.jar",
-      "size": 13224851,
-      "MD5": "20709279f836f3b5270974d2af0e514f",
-      "SHA256": "ed55bd7fd79d7b5024b85e00f2a613a23e9a324545ffd37f87dc9ad6bf36bede",
-      "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1.jar",
-      "gitBlobSha": "08013ca90258eb7ea89f8a3acc9dfef755322e1e"
-    },
-    {
-      "path": "primoria-0.1.8-stage1-release1.jar",
-      "size": 21445262,
-      "MD5": "9359f318a56c475d594499b7e7e5751f",
-      "SHA256": "2076553d0296ee02d0ff8b56a299093ab7abbe30c9d7ed1aff2239e584175538",
-      "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release1.jar",
-      "gitBlobSha": "594f075d607e26b8e1d49fe901913e534bcf3102"
-    },
-    {
-      "path": "primoria-0.1.8-stage1-release2.jar",
-      "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release2.jar",
-      "size": 21756417,
-      "MD5": "9907283a82cfa94336a6404342a0b1b4",
-      "SHA256": "0223b927c132915fa246b3489ecdf2f5f04432f5865dcb36b09c5aad5fc1d4b5",
-      "gitBlobSha": "648743e8a3bc407fe049236d7c9fc8bf5febd557"
-    }
-  ]
+    "status":  "artifact-verified",
+    "minecraft":  "1.21.1",
+    "neoforge":  "21.1.267",
+    "java":  21,
+    "files":  [
+                  {
+                      "path":  "primoria-0.1.8-stage1.jar",
+                      "size":  13224851,
+                      "MD5":  "20709279f836f3b5270974d2af0e514f",
+                      "SHA256":  "ed55bd7fd79d7b5024b85e00f2a613a23e9a324545ffd37f87dc9ad6bf36bede",
+                      "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1.jar",
+                      "gitBlobSha":  "08013ca90258eb7ea89f8a3acc9dfef755322e1e"
+                  },
+                  {
+                      "path":  "primoria-0.1.8-stage1-release1.jar",
+                      "size":  21445262,
+                      "MD5":  "9359f318a56c475d594499b7e7e5751f",
+                      "SHA256":  "2076553d0296ee02d0ff8b56a299093ab7abbe30c9d7ed1aff2239e584175538",
+                      "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release1.jar",
+                      "gitBlobSha":  "594f075d607e26b8e1d49fe901913e534bcf3102"
+                  },
+                  {
+                      "path":  "primoria-0.1.8-stage1-release2.jar",
+                      "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release2.jar",
+                      "size":  21756417,
+                      "MD5":  "9907283a82cfa94336a6404342a0b1b4",
+                      "SHA256":  "0223b927c132915fa246b3489ecdf2f5f04432f5865dcb36b09c5aad5fc1d4b5",
+                      "gitBlobSha":  "648743e8a3bc407fe049236d7c9fc8bf5febd557"
+                  },
+                  {
+                      "path":  "primoria-0.1.8-stage1-release3.jar",
+                      "size":  21759286,
+                      "MD5":  "bc34e41d92fcdbb203ca210c7141852c",
+                      "SHA256":  "92f655b8a59f7ac43d0525db34750fca12c715c41fac4379978799c3eec55202",
+                      "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release3.jar",
+                      "gitBlobSha":  "5fa2f19c04783d9dad61b276e6101e2b0df4c1f3"
+                  }
+              ]
 }
