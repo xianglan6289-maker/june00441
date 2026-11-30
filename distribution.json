@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.16",
+    "version":  "1.0.17",
     "servers":  [
                     {
                         "id":  "primoria-1.21.1",
                         "name":  "PRIMORIA",
-                        "description":  "?꾨━紐⑤━??쨌 Minecraft 1.21.1",
+                        "description":  "?袁ⓥ봺筌뤴뫀???夷?Minecraft 1.21.1",
                         "version":  "0.1.8-stage1",
                         "address":  "stallion-goldberg.tun.ply.gg:17947",
                         "minecraftVersion":  "1.21.1",
@@ -42,13 +42,13 @@
                                         },
                                         {
                                             "id":  "primoria:primoria:0.1.8-stage1",
-                                            "name":  "PRIMORIA 0.1.8 Stage 1 Release 17",
+                                            "name":  "PRIMORIA 0.1.8 Stage 1 Release 18",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "url":  "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release17/primoria-0.1.8-stage1.jar",
-                                                             "size":  21968726,
-                                                             "MD5":  "d9559fecbe078d0b02cdb2dfda6944ed",
-                                                             "SHA256":  "5bf7a935242b13eb950ea541ff73dbfaec64c2f0169d0b08642918e7d50dd7bd",
+                                                             "url":  "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release18/primoria-0.1.8-stage1.jar",
+                                                             "size":  21971876,
+                                                             "MD5":  "f3b6dd788c3071bbffac4d61c37317f2",
+                                                             "SHA256":  "fbb0d91400c8247b5d6188f148ad2dbeb85040d184c8ebf8b49388094726606a",
                                                              "path":  "mods/primoria.jar"
                                                          }
                                         }
