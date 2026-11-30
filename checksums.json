@@ -107,6 +107,14 @@
       "SHA256": "9fe0571fca0d869e47b5e61c77801ee4814ec557ec790be98b3e6f6bb07611dc",
       "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release12/primoria-0.1.8-stage1.jar",
       "gitBlobSha": "f650a3ce2410fc6a185c9c26635c833f8bf614ee"
+    },
+    {
+      "path": "primoria-0.1.8-stage1-release13.jar",
+      "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release13/primoria-0.1.8-stage1.jar",
+      "size": 21909240,
+      "MD5": "4f3331ce0e47f258ffd963d399b6a401",
+      "SHA256": "2fc3aec6ae09db56b381f7e81357fc365d08a2fd57558bf247b7e512851a7b3b",
+      "gitBlobSha": "3cd4cba241975ad715c1c7e8cabbab3dcdc176bc"
     }
   ]
 }

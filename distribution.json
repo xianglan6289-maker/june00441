@@ -1,5 +1,5 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "servers": [
     {
       "id": "primoria-1.21.1",
@@ -42,13 +42,13 @@
         },
         {
           "id": "primoria:primoria:0.1.8-stage1",
-          "name": "PRIMORIA 0.1.8 Stage 1 Release 12 - Network Registration Fix",
+          "name": "PRIMORIA 0.1.8 Stage 1 Release 13",
           "type": "File",
           "artifact": {
-            "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release12/primoria-0.1.8-stage1.jar",
-            "size": 21885563,
-            "MD5": "68e59fb796329bf38a8ab73a258a3833",
-            "SHA256": "9fe0571fca0d869e47b5e61c77801ee4814ec557ec790be98b3e6f6bb07611dc",
+            "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release13/primoria-0.1.8-stage1.jar",
+            "size": 21909240,
+            "MD5": "4f3331ce0e47f258ffd963d399b6a401",
+            "SHA256": "2fc3aec6ae09db56b381f7e81357fc365d08a2fd57558bf247b7e512851a7b3b",
             "path": "mods/primoria.jar"
           }
         }
