@@ -45,7 +45,7 @@
           "name": "PRIMORIA 0.1.8 Stage 1 Release 12 - Network Registration Fix",
           "type": "File",
           "artifact": {
-            "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/primoria-0.1.8-stage1-release12.jar",
+            "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release12/primoria-0.1.8-stage1.jar",
             "size": 21885563,
             "MD5": "68e59fb796329bf38a8ab73a258a3833",
             "SHA256": "9fe0571fca0d869e47b5e61c77801ee4814ec557ec790be98b3e6f6bb07611dc",
