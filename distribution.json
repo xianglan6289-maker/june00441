@@ -1,58 +1,58 @@
 {
-    "version":  "1.0.18",
-    "servers":  [
-                    {
-                        "id":  "primoria-1.21.1",
-                        "name":  "PRIMORIA",
-                        "description":  "?袁ⓥ봺筌뤴뫀???夷?Minecraft 1.21.1",
-                        "version":  "0.1.8-stage1",
-                        "address":  "stallion-goldberg.tun.ply.gg:17947",
-                        "minecraftVersion":  "1.21.1",
-                        "mainServer":  true,
-                        "autoconnect":  true,
-                        "javaOptions":  {
-                                            "supported":  "21.x",
-                                            "suggestedMajor":  21
-                                        },
-                        "neoForgeVersion":  "21.1.267",
-                        "modules":  [
-                                        {
-                                            "id":  "net.neoforged:neoforge:21.1.267:installer",
-                                            "name":  "NeoForge 21.1.267",
-                                            "type":  "ForgeHosted",
-                                            "artifact":  {
-                                                             "url":  "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-installer.jar",
-                                                             "size":  6992416,
-                                                             "MD5":  "2f657688ed06aa1f1bcf0d6e712563e0",
-                                                             "SHA256":  "25bbe66e82205abeccdfd23bdac61e6a8e9ff1333885f3c9f31d392a5ec97e60"
-                                                         },
-                                            "subModules":  [
-                                                               {
-                                                                   "id":  "neoforge-21.1.267",
-                                                                   "name":  "NeoForge official client profile",
-                                                                   "type":  "VersionManifest",
-                                                                   "artifact":  {
-                                                                                    "url":  "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/neoforge-21.1.267.json",
-                                                                                    "size":  21253,
-                                                                                    "MD5":  "de778b01d155e7fafca46d5e0fe968e7",
-                                                                                    "SHA256":  "cba7cf63090340ba32670ac337652581a031168effee00b4a629039484ebfd34"
-                                                                                }
-                                                               }
-                                                           ]
-                                        },
-                                        {
-                                            "id":  "primoria:primoria:0.1.8-stage1",
-                                            "name":  "PRIMORIA 0.1.8 Stage 1 Release 19",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "url":  "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release19/primoria-0.1.8-stage1.jar",
-                                                             "size":  21978689,
-                                                             "MD5":  "9aca863cb9361b5c716bcf0849fb469b",
-                                                             "SHA256":  "80b1988b9ffeb31128e0ec739a4bc640fa0f23d99397518d68c552bab82cbfc2",
-                                                             "path":  "mods/primoria.jar"
-                                                         }
-                                        }
-                                    ]
+    "version": "1.0.19",
+    "servers": [
+        {
+            "id": "primoria-1.21.1",
+            "name": "PRIMORIA",
+            "description": "?袁ⓥ봺筌뤴뫀???夷?Minecraft 1.21.1",
+            "version": "0.1.8-stage1",
+            "address": "stallion-goldberg.tun.ply.gg:17947",
+            "minecraftVersion": "1.21.1",
+            "mainServer": true,
+            "autoconnect": true,
+            "javaOptions": {
+                "supported": "21.x",
+                "suggestedMajor": 21
+            },
+            "neoForgeVersion": "21.1.267",
+            "modules": [
+                {
+                    "id": "net.neoforged:neoforge:21.1.267:installer",
+                    "name": "NeoForge 21.1.267",
+                    "type": "ForgeHosted",
+                    "artifact": {
+                        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-installer.jar",
+                        "size": 6992416,
+                        "MD5": "2f657688ed06aa1f1bcf0d6e712563e0",
+                        "SHA256": "25bbe66e82205abeccdfd23bdac61e6a8e9ff1333885f3c9f31d392a5ec97e60"
+                    },
+                    "subModules": [
+                        {
+                            "id": "neoforge-21.1.267",
+                            "name": "NeoForge official client profile",
+                            "type": "VersionManifest",
+                            "artifact": {
+                                "url": "https://raw.githubusercontent.com/xianglan6289-maker/june00441/main/neoforge-21.1.267.json",
+                                "size": 21253,
+                                "MD5": "de778b01d155e7fafca46d5e0fe968e7",
+                                "SHA256": "cba7cf63090340ba32670ac337652581a031168effee00b4a629039484ebfd34"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "primoria:primoria:0.1.8-stage1",
+                    "name": "PRIMORIA 0.1.8 Stage 1 Release 20",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release20/primoria-0.1.8-stage1.jar",
+                        "size": 22035347,
+                        "MD5": "be2394f8264bb6de3a55b85e511698d3",
+                        "SHA256": "1a4b3a2246d54fef52d50ab2869f71da6e232e24884c3a642c89438c3564be4a",
+                        "path": "mods/primoria.jar"
                     }
-                ]
+                }
+            ]
+        }
+    ]
 }
