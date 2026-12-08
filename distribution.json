@@ -1,5 +1,5 @@
 {
-    "version": "1.0.35",
+    "version": "1.0.36",
     "servers": [
         {
             "id": "primoria-1.21.1",
@@ -42,14 +42,38 @@
                 },
                 {
                     "id": "primoria:primoria:0.1.8-stage1",
-                    "name": "PRIMORIA 0.1.8 Stage 1 Release 36",
+                    "name": "PRIMORIA 0.1.8 Stage 1 Release 37",
                     "type": "File",
                     "artifact": {
-                        "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release36/primoria-0.1.8-stage1.jar",
-                        "size": 142575917,
-                        "MD5": "7a02f8614c9fc9ee9da370eab0f946a5",
-                        "SHA256": "e0c6a964c023c1b278661d57213101154d378d1c22244f5ffc1dd3387e94f301",
+                        "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release37/primoria-0.1.8-stage1.jar",
+                        "size": 142580344,
+                        "MD5": "d2d1311b883a03c40d0a41a3bc182a4a",
+                        "SHA256": "9d9faf5e7c3a0d6c0eb2f311412079737c2d5ce6f28a7614b4b21d1f60ec10f0",
                         "path": "mods/primoria.jar"
+                    }
+                },
+                {
+                    "id": "dokimobs:dokimobs:0.3.18",
+                    "name": "DokiMobs 0.3.18",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://mediafilez.forgecdn.net/files/9716/231/dokimobs-0.3.18-1.21.1-neoforge.jar",
+                        "size": 9671456,
+                        "MD5": "3976b171e6d2221826e35545b6ae8822",
+                        "SHA256": "9317fbfec55422da0448feb25d3fa75f289f8960759facbf18e0ec993abba3fa",
+                        "path": "mods/dokimobs-0.3.18-1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "eyelib:eyelib:21.1.42",
+                    "name": "Eyelib 21.1.42",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://mediafilez.forgecdn.net/files/9716/91/eyelib-21.1.42-1.21.1-neoforge.jar",
+                        "size": 10571336,
+                        "MD5": "5ae12d0a9a3fe1a105e8ef1d082e293c",
+                        "SHA256": "37348b76b60fb14f9e0255ef7943751af7a2c6ddf9863d421bcf9dfc6209d0c4",
+                        "path": "mods/eyelib-21.1.42-1.21.1-neoforge.jar"
                     }
                 }
             ]
