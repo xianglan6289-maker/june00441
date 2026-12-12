@@ -1,5 +1,5 @@
 {
-    "version": "1.0.37",
+    "version": "1.0.38",
     "servers": [
         {
             "id": "primoria-1.21.1",
@@ -42,13 +42,13 @@
                 },
                 {
                     "id": "primoria:primoria:0.1.8-stage1",
-                    "name": "PRIMORIA 0.1.8 Stage 1 Release 38",
+                    "name": "PRIMORIA 0.1.8 Stage 1 Release 39",
                     "type": "File",
                     "artifact": {
-                        "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release38/primoria-0.1.8-stage1.jar",
-                        "size": 144769364,
-                        "MD5": "4183376e60143a072be25192d76889c4",
-                        "SHA256": "d31c2ba5495c3e63faf55286aea18b1d03e1cfc934d869b454a76f5fd6ad790a",
+                        "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release39/primoria-0.1.8-stage1.jar",
+                        "size": 172468879,
+                        "MD5": "f23b9e2226e3bef0048c0f60377d94e0",
+                        "SHA256": "d1f1cfa8d291a9c58f8885d24d06c43b55c857cbd6954f71578362ee64cfeb3a",
                         "path": "mods/primoria.jar"
                     }
                 },
@@ -74,6 +74,54 @@
                         "MD5": "5ae12d0a9a3fe1a105e8ef1d082e293c",
                         "SHA256": "37348b76b60fb14f9e0255ef7943751af7a2c6ddf9863d421bcf9dfc6209d0c4",
                         "path": "mods/eyelib-21.1.42-1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "epicfight:epicfight:epic-fight-21.17.3.1-mc1.21.1-neoforge",
+                    "name": "Epic Fight",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/8HHhJt6i/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
+                        "size": 8578288,
+                        "MD5": "b4d1d7e4c195fca39ce3a83690cdb147",
+                        "SHA256": "8b882554cf10086398340fbdc741819ee72a801a3adce516c7f4768326a39526",
+                        "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "wom:wom:wom-2.0.178-mc1.21.1-neoforge",
+                    "name": "Weapons of Miracles",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://cdn.modrinth.com/data/oWx9p4ug/versions/9A6sb3T8/WeaponsOfMiracles-2.0.178.jar",
+                        "size": 20941584,
+                        "MD5": "1d9ae30fb34bb45c11e58e33433ca860",
+                        "SHA256": "0c36ba17bc812c65f5e37f9227d8b6a5185aac70b82a88d1bf52ee13103592cc",
+                        "path": "mods/wom-2.0.178-mc1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "invincible:invincible:invincible-21.15.8.2-mc1.21.1-neoforge",
+                    "name": "Invincible Lib",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://cdn.modrinth.com/data/cdaWrTra/versions/kQ8bnlol/invincible-21.15.8.2-mc1.21.1-neoforge.jar",
+                        "size": 245153,
+                        "MD5": "8e716f0d147659080635c51da7c7b222",
+                        "SHA256": "59ecde959881f679c3c2d94771d44e5e5376bfd8b1a144288063f4deb2b8c9f5",
+                        "path": "mods/invincible-21.15.8.2-mc1.21.1-neoforge.jar"
+                    }
+                },
+                {
+                    "id": "chiselsandbits:chiselsandbits:chisels-and-bits-neoforge-21.1.40",
+                    "name": "Chisels & Bits",
+                    "type": "File",
+                    "artifact": {
+                        "url": "https://mediafilez.forgecdn.net/files/9455/199/chisels-and-bits-neoforge-21.1.40.jar",
+                        "size": 1698929,
+                        "MD5": "e65df6977aa0a805e3fd8df84dafb1bb",
+                        "SHA256": "69ff7fa25553b6277d4801367531298595095e684c1b49df9eaed1bae61bafde",
+                        "path": "mods/chisels-and-bits-neoforge-21.1.40.jar"
                     }
                 }
             ]
