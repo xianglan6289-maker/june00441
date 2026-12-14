@@ -331,6 +331,14 @@
             "MD5": "fe3f7776f92091f65e79843c226d9320",
             "SHA256": "7ba5c981a451cf397252b616f893d7dee5852390ac3ffbc0d79b09164ae752b3",
             "gitBlobSha": "a33bc6b05eac82d4b51b77ba64329c151cd20fef"
+        },
+        {
+            "url": "https://github.com/xianglan6289-maker/june00441/releases/download/primoria-0.1.8-stage1-release46/primoria-0.1.8-stage1.jar",
+            "size": 190334093,
+            "MD5": "d7407ff82a110944a436a03ccbbd32ce",
+            "SHA256": "128891b952efde333ee01d8433a8e626591ad2cbde3eba60d05c506a78514d1c",
+            "path": "primoria-0.1.8-stage1-release46.jar",
+            "gitBlobSha": "e12934e131b67068a5d0d4329855ccf182b3b7ed"
         }
     ]
 }
